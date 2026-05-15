@@ -1,0 +1,52 @@
+BOT IPTV V6 — COMANDOS
+
+INSTALAR:
+cd /sdcard/Download
+unzip -o telegram_iptv_bot_v6_auth_diagnostico.zip
+cd telegram_iptv_bot_v6_auth_diagnostico
+bash instalar.sh
+
+RODAR DEPOIS:
+cd ~/telegram_iptv_bot
+python app.py
+
+MENU:
+/start
+/menu
+
+LISTAS:
+/nova_lista lista 1
+/usar_lista lista 1
+/listas
+/lista_atual
+
+IMPORTAR:
+/importar URL
+/xtream http://servidor.com:8080 usuario senha
+
+AUTH AUTORIZADO:
+/auth_status
+/auth_none
+/auth_basic usuario senha
+/auth_bearer SEU_TOKEN
+/auth_header Nome-Header: valor
+
+BUSCAR:
+/buscar nome
+/grupos
+
+TESTAR:
+/testar_todos
+/cancelar_teste
+/falhos
+/remover_falhos
+
+EXPORTAR:
+/exportar m3u
+/exportar json
+/exportar_falhos m3u
+/exportar_falhos json
+
+JUNTAR:
+/juntar lista 1 | lista 2
+/juntar_todas lista final
